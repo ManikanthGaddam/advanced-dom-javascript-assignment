@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.container {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+textarea {
+    height: 100px;
+}
+.error {
+    color: red;
+    font-size: 12px;
+    min-height: 16px;
+}
+.success {
+    color: green;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid green;
+    border-radius: 4px;
+}
+.hidden {
+    display: none;
+}
+#messageList {
+    margin-top: 20px;
+}
+.message-item {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+.message-item button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
